@@ -1,0 +1,28 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+
+  /* Replace with your background image file name or URL */
+  background-image: url('./images/ddlc.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Centered picture styling */
+.center-image {
+  max-width: 300px;
+  width: 80%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease;
+}
+
+.center-image:hover {
+  transform: scale(1.05);
+}
